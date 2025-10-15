@@ -1,0 +1,87 @@
+<!doctype html> <!-- HTML5 doctype -->
+<html lang="en"> <!-- Language Local -->
+<head>
+  <meta charset="utf-8"> <!-- Setting Characterset to UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Responsive layout on mobile? -->
+  <title>My First Web Page</title> <!-- Appears in the browser tab and bookmarks -->
+  <style>
+    *{box-sizing:border-box} /* padding/border */
+
+    body{
+      margin:0; /* Remove default margins */
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; /* Use the operating system default font */
+      line-height:1.6; /* Comfortable reading text spacing */
+      color:#0f172a; /* Strong contrast for body text */
+      background:#f8fafc; /* Soft background to reduce glare */
+    }
+
+    main{
+      max-width:720px; /* Text length within comfortable range */
+      margin:3rem auto; /* Center the content  */
+      padding:0 1rem; /* Side padding */
+    }
+
+    h1{
+      margin:0 0 1rem; /* Space below the heading */
+      text-align:center; /* Clear visual hierarchy */
+      font-size:clamp(1.5rem,2.5vw+1rem,2.25rem); /* Better adaptability */
+    }
+
+    section{
+      background:#fff; /* Setting background color */
+      border:1px solid #e2e8f0; /* Setting border color */
+      border-radius:12px; /* rounding corners */
+      padding:1.25rem; /* interior text padding */
+      box-shadow:0 1px 2px rgba(15,23,42,.06); /* shadow = depth */
+    }
+
+    dl{
+      display:grid; /* Two column layout */
+      grid-template-columns:1fr 2fr; /* Labels sizing */
+      gap:.5rem 1rem; /* Vertical and horizontal spacing */
+      margin:0; /* Reset default margins */
+    }
+
+    dt{
+      font-weight:600; /* Emphasize labels */
+      color:#475569; /* Setting text colors */
+    }
+
+    dd{
+      margin:0; /* Align with labels */
+      font-weight:500; /* Slightly bolder text */
+    }
+
+    footer{
+      margin:2rem 0; /* Separation from main content */
+      text-align:center; /* Align with the page title */
+      color:#475569; /* Text color */
+      font-size:.95rem; /* Small font size */
+    }
+  </style>
+</head>
+<body>
+  <main> <!-- Main landmark. -->
+    <h1>My First Web Page</h1> <!-- Primary page heading -->
+
+    <section>
+      <!-- Subsection heading -->
+      <h2>Course Information</h2>
+
+      <!-- Definition list to display information -->
+      <dl>
+        <dt>Username</dt><dd>aamnesiaa/mbv4</dd>
+        <dt>Course Name</dt><dd>Introduction to Website Development</dd>
+        <dt>Course Number</dt><dd>IS117</dd>
+        <dt>Section</dt><dd>001</dd>
+      </dl>
+    </section>
+
+    <footer>
+      <!-- Copyright notice and due date -->
+      &copy; Matthew Viray • Due:
+      <time datetime="2025-10-14">2025-10-14</time>
+    </footer>
+  </main>
+</body>
+</html>
